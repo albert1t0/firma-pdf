@@ -194,3 +194,11 @@ Firma la primera página (índice 0).
 - Si se proporciona un directorio como entrada, se procesan todos los archivos `.pdf` que contenga.
 - Si las coordenadas caen fuera de los márgenes de la página, se muestra una **advertencia** pero el archivo se genera igualmente.
 - Al finalizar se muestra un resumen con la cantidad de archivos firmados y errores.
+
+---
+
+## Licencia
+
+Copyright (C) 2026 Alberto Torreblanca
+
+Este proyecto se distribuye bajo la [GNU Affero General Public License v3.0](LICENSE) (AGPL-3.0). Usa [PyMuPDF](https://pymupdf.readthedocs.io/), disponible bajo AGPL-3.0 o licencia comercial de Artifex. Si ofreces una versión modificada como servicio en red, debes poner su código fuente a disposición de sus usuarios.

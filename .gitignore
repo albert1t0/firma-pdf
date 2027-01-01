@@ -140,3 +140,7 @@ documentos.zip
 # Environment variables
 .env.local
 .env.*.local
+
+# Documentos: no versionar PDF (pueden contener datos personales)
+*.pdf
+*.PDF
